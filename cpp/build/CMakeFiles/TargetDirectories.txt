@@ -1,3 +1,0 @@
-/Users/mzootfb/Sites/trade-risk-platform/cpp/build/CMakeFiles/quant_engine.dir
-/Users/mzootfb/Sites/trade-risk-platform/cpp/build/CMakeFiles/edit_cache.dir
-/Users/mzootfb/Sites/trade-risk-platform/cpp/build/CMakeFiles/rebuild_cache.dir
