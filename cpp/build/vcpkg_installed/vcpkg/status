@@ -1,0 +1,23 @@
+Package: vcpkg-cmake-config
+Version: 2026-07-21
+Architecture: arm64-osx
+Multi-Arch: same
+Abi: 13f952627540f06eb3a66ea356e3141028267b89c6cd8f03482355b4f5d222b0
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2026-11-09
+Architecture: arm64-osx
+Multi-Arch: same
+Abi: 9e41fa722673d464c93d7dde6ce1288efc136472ccc94fb6dafbe0d96f305a1a
+Status: install ok installed
+
+Package: fmt
+Version: 12.2.1
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: arm64-osx
+Multi-Arch: same
+Abi: 46442df138e280971856dedc6b8517a340592a9bf1b90389678ce1cc7779c05e
+Description: {fmt} is an open-source formatting library providing a fast and safe alternative to C stdio and C++ iostreams.
+Status: install ok installed
+

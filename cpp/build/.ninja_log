@@ -1,0 +1,8 @@
+# ninja log v7
+12	275	1796844707923703097	CMakeFiles/HelloWorld.dir/helloworld.cpp.o	ee2c1c14f61a508c
+275	418	1796844708186928914	HelloWorld	c9ba1f5355db6c6f
+7	15	1796844707901573309	clean	7eb198a2a14a776
+2	1722	1796848014024817831	build.ninja	5272c2f14b79c86
+2	1722	1796848014024817831	/Users/mzootfb/Sites/trade-risk-platform/cpp/build/cmake_install.cmake	5272c2f14b79c86
+0	603	1796848014030478012	CMakeFiles/quant_engine.dir/src/main.cpp.o	d8ccb7c78c81729b
+605	648	1796848014634946635	quant_engine	f08650658abaacfd
